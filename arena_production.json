@@ -27308,5 +27308,15 @@
     "water": 49,
     "field_remarks": "HI- 547\nB\nWell test B- 4 C- 2\nSwapped B- 2 into test\nSwap ice maker \nContinue working with compliance \nMaintain Production \nSwap water filters\nChanged trim and seat on Inlet filter sep. Inlet side dump\nHI- 547\nC \nDaily visit shakeouts and casing",
     "source_file": "2026-11-30__Arena Partner DPR.pdf"
+  },
+  {
+    "production_date": "2026-11-30",
+    "gas_sales": 14229,
+    "oil_sales": 443,
+    "pf_fuel": 64,
+    "vent_flare": 13,
+    "water": 49,
+    "field_remarks": "HI- 547\nB\nWell test B- 2 and C- 2\n \nChanged range charts\nTop off compressor\nMaintain production\nClean compressor skid\nClean oil tank skid\nWorking With compliance \nBSEE Annual Did crane, Casings, firewater pump, Floatcell pumps, Navaids. \nHI- 547\nC \nDaily visit shakeouts and casings",
+    "source_file": "2026-12-01__Arena Partner DPR.pdf"
   }
 ]
