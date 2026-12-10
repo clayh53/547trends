@@ -27388,5 +27388,15 @@
     "water": 66,
     "field_remarks": "HI- 547\nB\nESSI did our quarterly inspection on Nav-Aids and foghorn. Did our quarterly on fire \n& gas also for pretesting.\nTemp. generator went down under voltage a couple times, got it BOL.\nSwapped pipeline pump from PAX 7201 to PAX 7200 to put some runtime on other\npump.\nLabeled buckets around platform.\nChanged out bad versa on skimmer water dump.\nMade adjustments to water controller on HP sep. due to controller hung close.\nHI- 547\nC\nMade daily visit pulled shakeouts and went over process equip. \nInstalled crystal gauge on vent scrubber pump to run a new range for PSHL.\nWent through firefighting and lifesaving deficiencies, will sign off on annual \ndeficiencies and upload to SEMS.\nClosed out task ID# 5151\n, new SDSs in hard copy binder in weatherproof box for all \nchemicals onboard.\nPut C- 1 well to test and started test.",
     "source_file": "2026-12-08__Arena Partner DPR.pdf"
+  },
+  {
+    "production_date": "2026-12-08",
+    "gas_sales": 14072,
+    "oil_sales": 452,
+    "pf_fuel": 69,
+    "vent_flare": 14,
+    "water": 66,
+    "field_remarks": "HI- 547\nB\nCrane Ops. offloaded Emelie Rose and made personnel transfer.\nMMA came out and finished annual inspection on fire and gas detection, \neverything went well. Pointed out some bad grating around platform, I got photos \nand will send out a hitlist of point outs. Had to barricade one area on sub-cellar \ndeck most of the point outs are already in the integrity tracker.\nChanged oil and fuel filters on temp generator.\nBrand started erecting scaffold near vent scrubbers for hot bolting project on \nflanges on HP/Line Heater Piping.\nUPCS started assisting scaffold builder staging up scaffold.\nGenesis did our monthly inspection on gas sales. \nHI- 547\nC\nMade daily visit pulled shakeouts and went over process equip.\nEntered test on C- 1 well and started another test.\nESSI did our quarterly Nav-Aid inspection.\nHI- 536\nC\nMade visit on Emelie Rose with ESSI and PIC. \nRepaired Nav-Aid batteries and bad voltage regulator got Nav-Aids back in working \norder.\nESSI did quarterly Nav-Aid Inspection.",
+    "source_file": "2026-12-09__Arena Partner DPR.pdf"
   }
 ]
