@@ -27438,5 +27438,15 @@
     "water": 119,
     "field_remarks": "HI- 547\nB\nContacted Genesis and they gave approval to swap swapped meter runs, we are \nnow flowing through gas sales meter \n#1 and seeing a correct flowrate about 14\nmmcfd rate.\nEntered test on B- 2 well and started another test.\nGreased the KAQ- 9030 SDV, function tested valve and it does leak notified field\nforeman, techs should be out to repair valve.\nCleaned up in galley and living quarters. \nStarted on monthly firefighting and lifesaving inspection.\nHI- 547\nC\nMade daily visit pulled shakeouts and went over process equip. \nMade order for new haskel pump for equalizing C- 2 SCSSV due to other pump not\npressuring up topside.\nDid our monthly ESD/TSE, platform down 10\nmin.\nEntered test on C- 1 well and put C- 2 well in test.\nDownhole scada batteries going in fault at night and not reading on scada but they \nare working in the day. Placed order for 4 new batteries.",
     "source_file": "2026-12-13__Arena Partner DPR.pdf"
+  },
+  {
+    "production_date": "2026-12-13",
+    "gas_sales": 13914,
+    "oil_sales": 417,
+    "pf_fuel": 93,
+    "vent_flare": 13,
+    "water": 125,
+    "field_remarks": "HI- 547\nB\nFinished our monthly firefighting and lifesaving inspection.\nEntered test on B 2 well and put B 4 to test.\nDid our weekly biocide treatment.\nHooked up spare IR machine and got our ready to send in.\nHad to reboot the Hughes network again for Rosefield due to loss of comms, got it \nback working.\nRaised water level in HP and LP Sep. due to carryover.\nHI- 547\nC\nNo visit due to weather.\nEntered test on C 2 well.",
+    "source_file": "2026-12-14__Arena Partner DPR.pdf"
   }
 ]
