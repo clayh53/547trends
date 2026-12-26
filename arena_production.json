@@ -27548,5 +27548,15 @@
     "water": 82,
     "field_remarks": "HI- 547\nB \nHooked up Gas generator into the switch gear and checked rotation. Unhooked and \nmoved Rental leads out of the way.\nWell test on C- 1\nMade a good round on platform before weather hit and tied everything down.\nCompressor down at \n2:30 Due to valves on the second stage.\nB- 1 B- 2 and B- 4 shut-in at\n2:30 C-platform still flowing.\nHI- 547\nC \nDaily Visit Shakeouts and Casings.  \nQuick visit.",
     "source_file": "2026-12-24__Arena Partner DPR.pdf"
+  },
+  {
+    "production_date": "2026-12-24",
+    "gas_sales": 13672,
+    "oil_sales": 436,
+    "pf_fuel": 85,
+    "vent_flare": 23,
+    "water": 56,
+    "field_remarks": "HI- 547\nB \nCompressor down 2\nPM. Second stage issue. Two Discharge valves on Cylinder \n#1\nBusted. Got the oiling rates we were over oiling. Left was 6 Sec. Set to 13\n. Right \nwas 4.5 set to 11\n \nChanged the Dump on the Glycol Sep. The diaphragm Busted and was leaking out \nthe Vent.\nChanged Ballast in the MCC for lights. \nPicked up leads for the Rental gen.\nWeekly fire water pump and Capsule inspection.\nWell test on B- 4 And C- 1\nHI- 547\nC \nDaily visit.",
+    "source_file": "2026-12-25__Arena Partner DPR.pdf"
   }
 ]
