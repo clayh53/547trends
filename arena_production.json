@@ -27608,5 +27608,15 @@
     "water": 48,
     "field_remarks": "HI- 547\nB\nWell Test B- 1 and C- 2\nCleaned Compressor skid \nCleaned living quarters and Galley\nGet ready for crew change\nMaintain production\nMMA did they\n\u2019\nre holiday visit with a safety meeting\nHI- 547\nC \nDaily Visit\nChanged eye wash station",
     "source_file": "2026-12-30__Arena Partner DPR.pdf"
+  },
+  {
+    "production_date": "2026-12-30",
+    "gas_sales": 13449,
+    "oil_sales": 425,
+    "pf_fuel": 75,
+    "vent_flare": 13,
+    "water": 48,
+    "field_remarks": "HI- 547\nB\nMade crew change and went over the relief notes.\nDid our weekly inspections on FWP, life capsule, chemical inventory, and platform \nstatus.\nWent through chemical injection rates.\nCleaned out injection quill on SD- 16 going to skimmer.\nHI- 547\nC\nMade our daily visit and went over process equipment and pulled shakeouts.",
+    "source_file": "2026-12-31__Arena Partner DPR.pdf"
   }
 ]
